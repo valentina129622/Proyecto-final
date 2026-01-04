@@ -1,0 +1,95 @@
+/* PALETA DE COLORES - Basada en prototipos Figma (Teal/Cyan) */
+:root {
+    --color-teal-dark: #00796b;     /* Azul/Verde Oscuro */
+    --color-teal-medium: #00a896;   /* Teal Medio, como acento principal */
+    --color-background: #f0f2f5;    /* Fondo de la página */
+    --color-action-info: #17a2b8;   /* Azul para botones de info/editar */
+    --color-action-danger: #e53935; /* Rojo para botones de eliminar */
+}
+
+/* ----------------------------------- */
+/* GLOBAL Y UTILIDADES */
+/* ----------------------------------- */
+body {
+    background-color: var(--color-background);
+    font-family: Arial, Helvetica, sans-serif;
+    min-height: 100vh;
+}
+
+/* Clases de utilidad para el tema */
+.bg-dark-custom {
+    background-color: var(--color-teal-dark) !important;
+}
+.text-primary-custom {
+    color: var(--color-teal-medium) !important;
+}
+.btn-primary-custom {
+    background-color: var(--color-teal-medium);
+    border-color: var(--color-teal-medium);
+    color: white;
+    transition: background-color 0.3s;
+}
+.btn-primary-custom:hover {
+    background-color: #008f7b; 
+    border-color: #008f7b;
+    color: white;
+}
+
+/* ----------------------------------- */
+/* NAVBAR */
+/* ----------------------------------- */
+.navbar-brand .logo-filter {
+    filter: drop-shadow(0 0 2px rgba(0, 0, 0, 0.5));
+}
+.navbar-nav .nav-link.active {
+    border-bottom: 3px solid var(--color-teal-medium);
+}
+
+
+/* ----------------------------------- */
+/* TABLA DE INVENTARIO */
+/* ----------------------------------- */
+.table-responsive {
+    border-radius: 10px !important;
+    overflow: hidden;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.table-dark-custom th {
+    font-weight: 800;
+    text-transform: uppercase;
+    font-size: 0.85rem;
+    color: white;
+    background-color: var(--color-teal-dark) !important; 
+}
+
+table tbody tr:hover {
+    background-color: #e6f2ff;
+    cursor: default;
+}
+
+/* Buscador */
+.inventario-buscador input {
+    border-left: 0;
+}
+
+/* Botones de Acción */
+.btn-info-custom {
+    background-color: var(--color-action-info);
+    border-color: var(--color-action-info);
+    color: white;
+}
+.btn-info-custom:hover {
+    background-color: #138496;
+    border-color: #138496;
+}
+
+.btn-danger-custom {
+    background-color: var(--color-action-danger);
+    border-color: var(--color-action-danger);
+    color: white;
+}
+.btn-danger-custom:hover {
+    background-color: #c62828;
+    border-color: #c62828;
+}

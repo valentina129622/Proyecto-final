@@ -1,0 +1,103 @@
+/* PALETA DE COLORES - Basada en prototipos Figma (Teal/Cyan) */
+:root {
+    --color-teal-dark: #00796b;     /* Azul/Verde Oscuro, para Navbar y Footer */
+    --color-teal-medium: #00a896;   /* Teal Medio, como acento principal */
+    --color-teal-light: #4db6ac;    /* Teal Claro, para fondos sutiles */
+    --color-background: #f0f2f5;    /* Fondo de la página */
+    --color-accent: #ffb700;        /* Color de contraste (Amarillo/Naranja) */
+}
+
+/* ----------------------------------- */
+/* GLOBAL */
+/* ----------------------------------- */
+body {
+    background-color: var(--color-background);
+    font-family: Arial, Helvetica, sans-serif;
+    min-height: 100vh;
+}
+
+/* Clases de utilidad para el tema */
+.bg-primary-custom {
+    background-color: var(--color-teal-dark) !important;
+}
+.bg-header-custom {
+    background: linear-gradient(90deg, #ffffff, var(--color-teal-light), #ffffff) !important;
+}
+.text-primary-custom {
+    color: var(--color-teal-medium) !important;
+}
+.bg-dark-custom {
+    background-color: #343a40 !important; 
+}
+.btn-outline-primary-custom {
+    color: var(--color-teal-medium);
+    border-color: var(--color-teal-medium);
+}
+.btn-outline-primary-custom:hover {
+    background-color: var(--color-teal-medium);
+    color: white;
+    border-color: var(--color-teal-medium);
+}
+
+/* ----------------------------------- */
+/* NAVBAR */
+/* ----------------------------------- */
+.navbar-brand .logo-filter {
+    /* Filtro para el logo (Mantenido para el color original de la imagen) */
+    filter: drop-shadow(0 0 3px rgba(0, 0, 0, 0.5));
+}
+
+/* ----------------------------------- */
+/* CAROUSEL */
+/* ----------------------------------- */
+.carousel-custom {
+    max-height: 400px; 
+    margin-top: 5px;   
+}
+.carousel-inner {
+    border-radius: 0 0 10px 10px; 
+    overflow: hidden;
+}
+.carousel-inner img {
+    height: 400px;
+    object-fit: cover;
+}
+
+/* Colores de los Indicadores (Puntos) */
+.carousel-indicators [data-bs-target] {
+    background-color: var(--color-teal-medium); 
+}
+.carousel-indicators .active {
+    background-color: var(--color-teal-dark); 
+}
+
+/* Estilo de los Controles (Flechas) */
+.carousel-control-custom {
+    opacity: 0.8; 
+}
+
+/* ----------------------------------- */
+/* CARDS (Módulos de Funcionalidad) */
+/* ----------------------------------- */
+.card-custom {
+    border-radius: 15px; 
+    transition: transform 0.3s ease-in-out, box-shadow 0.3s ease-in-out;
+    border: 1px solid rgba(0, 0, 0, 0.05);
+}
+
+.card-custom:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.1); 
+}
+
+.card-body h5 {
+    font-weight: 700;
+    color: #333;
+}
+
+/* ----------------------------------- */
+/* FOOTER */
+/* ----------------------------------- */
+footer {
+    border-top: 3px solid var(--color-teal-medium); 
+}
